@@ -1,8 +1,8 @@
 # Eight Arms, One Ramen Pot
 
-![make.fun](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)
-![rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/lowaxwel-lab/eight-arms-ramen-pot/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/lowaxwel-lab/eight-arms-ramen-pot/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/lowaxwel-lab/eight-arms-ramen-pot/rank.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/lowaxwel-lab/eight-arms-ramen-pot/reward.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
 
 Entry for the make.fun bounty **"Eight Arms, One Ramen Pot"**:
 https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0
